@@ -7,6 +7,10 @@ Instrument Advisor to system ekspercki pomagający wybrać instrument muzyczny n
 - Igor Komar
 - Wiktor Sinkiewicz
 
+## Uruchomienie na Windows
+
+Pobierz plik [InstrumentAdvisor.exe](InstrumentAdvisor.exe) z głównego katalogu repozytorium i uruchom go. Program nie wymaga instalacji Pythona ani dodatkowych plików.
+
 ## Uruchomienie ze źródeł
 
 Potrzebny jest Python 3.12 z modułem Tkinter. W systemie Linux może być konieczna instalacja pakietów `python3-tk` i `python3-venv`.
