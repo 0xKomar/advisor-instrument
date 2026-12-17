@@ -1,0 +1,37 @@
+{
+  "source": "eKursy course 17861, folder 1451552, Instrument Flow Chart.jpg",
+  "purpose": "Independent source transcription for tests; NEVER loaded by the application.",
+  "arrow_audit": [
+    "McCartney's dashed diagonal passes across the centre-of-attention connector and continues to Acoustic Guitar; a crossing is not a junction.",
+    "The upper-right line from Too many people too much noise runs upward left of the house to Piano, not to the jazz question.",
+    "I'm not a brat runs downward then turns toward the house, not toward the Double Bass picture.",
+    "The source explicitly connects Sitteth to Lute and Standeth to Harpsichord; preserve this even if unexpected."
+  ],
+  "root": "age-range",
+  "questions": {
+    "age-range": {"age-0-5": "?child-prodigy", "age-6-12": "?practice-time", "age-13-plus": "?unlimited-resources"},
+    "child-prodigy": {"yes": "=violin", "happy-to-play": "?practice-time"},
+    "practice-time": {"yes": "=piano", "just-playing": "?family-mad"},
+    "family-mad": {"wouldnt-i-just": "=recorder", "not-a-brat": "?house-space"},
+    "unlimited-resources": {"yes": "=harp", "not-really": "?musical-ability"},
+    "musical-ability": {"amazing": "?nerves", "not-an-iota": "=comb-and-tissue-paper", "some": "?composer"},
+    "nerves": {"not-quite": "=piano", "steel": "=french-horn"},
+    "composer": {"yes": "?composer-style", "not-particularly": "?centre-of-attention"},
+    "composer-style": {"mozart": "=piano", "mccartney": "=acoustic-guitar"},
+    "centre-of-attention": {"star": "=piano", "team-player": "?house-space"},
+    "house-space": {"church": "=organ", "plenty": "?orchestra", "compact": "?neighbours"},
+    "orchestra": {"too-many-people": "=piano", "symphony": "?heavy-weights", "baroque": "?sit-or-stand"},
+    "heavy-weights": {"superman": "?jazz", "not-a-wimp": "?condensation"},
+    "jazz": {"sure-thing": "=double-bass", "noise": "=tuba"},
+    "neighbours": {"with-a-passion": "?rhythm-timing", "quite-nice": "?folk-music"},
+    "folk-music": {"flowers": "=acoustic-guitar", "not-a-hippy": "=digital-piano"},
+    "rhythm-timing": {"human-metronome": "=percussion", "ok": "=trombone"},
+    "condensation": {"music-above-hygiene": "?challenge", "stay-dry": "?jokes"},
+    "challenge": {"life-too-short": "?reeds", "bring-it-on": "=oboe"},
+    "jokes": {"sensitive": "=cello", "good-laugh": "=viola"},
+    "reeds": {"like-challenge": "=bassoon", "too-much-hassle": "?sound-style", "manual-tasks": "?cover-band"},
+    "sound-style": {"louder": "=trumpet", "elegant": "=flute"},
+    "cover-band": {"own-solo": "=saxophone", "definitely-not": "=clarinet"},
+    "sit-or-stand": {"sitteth": "=lute", "standeth": "=harpsichord"}
+  }
+}
